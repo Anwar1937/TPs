@@ -1,0 +1,14 @@
+[project]
+name = "tp4-architecture-transformer"
+version = "0.1.0"
+description = "TP4 - Architecture Transformer : RNN, LSTM, MiniTransformer sur séries temporelles, GPT-2 et BERT multilingue"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "ipykernel",
+    "matplotlib",
+    "nbconvert",
+    "numpy",
+    "torch",
+    "transformers",
+]

@@ -1,0 +1,19 @@
+[project]
+name = "tp3-rag-multimodal-agentique"
+version = "0.1.0"
+description = "TP3 - Pipeline RAG Multimodal (PyMuPDF, OpenCLIP, ChromaDB) et Couche Agentique ReAct"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "chromadb",
+    "ipykernel",
+    "matplotlib",
+    "nbconvert",
+    "numpy",
+    "openai",
+    "open-clip-torch",
+    "pillow",
+    "pymupdf",
+    "python-dotenv",
+    "torch",
+]

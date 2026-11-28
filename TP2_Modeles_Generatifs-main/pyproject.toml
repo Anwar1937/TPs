@@ -1,0 +1,14 @@
+[project]
+name = "tp2-modeles-generatifs"
+version = "0.1.0"
+description = "TP2 - Modèles génératifs (discriminatif, auto-encodeur, VAE) avec PyTorch sur MNIST"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel",
+    "matplotlib",
+    "scikit-learn",
+    "torch",
+    "torcheval",
+    "torchvision",
+]
